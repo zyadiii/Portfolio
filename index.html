@@ -4,8 +4,143 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Portfolio</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
-    
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="navbar__logo">YourName</a>
+
+            <ul class="navbar__links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero__content">
+                <p class="hero__greeting">Hello, I'm</p>
+                <h1 class="hero__name">ADRIAN NOLASCO</h1>
+                <p class="hero__motto">
+                    An aspiring full-stack developer and UI/UX designer, excited to build
+                    the interfaces that make cozy games feel like home.
+                </p>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About me</h2>
+
+            <div class="accordion">
+                <details class="accordion__item">
+                    <summary>01 - Personal Life</summary>
+                    <p>Write about who you are, where you're from, and what you enjoy.</p>
+                </details>
+
+                <details class="accordion__item">
+                    <summary>02 - Educational Background</summary>
+                    <h3>Where I study</h3>
+                    <p>Your school and course.</p>
+                    <h3>What I'm learning</h3>
+                    <ul>
+                        <li>HTML and CSS</li>
+                        <li>JavaScript</li>
+                        <li>UI/UX design basics</li>
+                    </ul>
+                </details>
+
+                <details class="accordion__item">
+                    <summary>03 - Hobbies and Interests</summary>
+                    <ul>
+                        <li>Playing cozy games</li>
+                        <li>Studying game UI</li>
+                        <li>Add your own here</li>
+                    </ul>
+                </details>
+
+                <details class="accordion__item">
+                    <summary>04 - Goals</summary>
+                    <ol>
+                        <li>Finish my first portfolio</li>
+                        <li>Build a cozy inventory screen</li>
+                        <li>Learn full-stack development</li>
+                        <li>Design UI for a cozy game</li>
+                    </ol>
+                </details>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">TypeScript</div>
+                <div class="skill-card">MySQL</div>
+                <div class="skill-card">PostgreSQL</div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img src="assets/images/project-1.png" alt="Screenshot of my cozy inventory screen">
+                    <h3>Cozy Inventory Screen</h3>
+                    <p>A short line about what it is and what you used to build it.</p>
+                </article>
+
+                <article class="project-card">
+                    <img src="assets/images/project-2.png" alt="Screenshot of my game UI redesign">
+                    <h3>Game UI Redesign</h3>
+                    <p>A short line about what you changed and why.</p>
+                </article>
+
+                <article class="project-card">
+                    <img src="assets/images/project-3.png" alt="Screenshot of my UI teardown">
+                    <h3>UI Teardown</h3>
+                    <p>A short line about the game UI you analyzed.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Adrian Nolasco</p>
+    </footer>
 </body>
 </html>
