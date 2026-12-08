@@ -1,0 +1,57 @@
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+    /* Color Palette */ 
+    --color-bg: #121725;
+    --color-bg-alt: #293043;
+    --color-nav-start: #121725;
+    --color-nav-end: #1d2842;
+    --color-text: #E5EDFF;
+    --color-accent: #295dd6;
+
+    --color-panel: #2e2f45;
+    --color-panel-dark: #1a1b2e;
+    --color-panel-text: #E5EDFF;
+
+    --font-heading: 'Roboto', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 5rem;
+
+    --radius: 16px;
+    --shadow: 0 4px 12px rgba(74, 59, 50, 0.12);
+    --transition: 0.25s ease;
+}

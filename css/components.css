@@ -1,0 +1,127 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-sm) var(--space-lg);
+    padding: var(--space-md) var(--space-lg);
+    background: linear-gradient(to top, var(--color-nav-start) 0%, var(--color-nav-end) 100%);
+}
+
+.navbar__logo {
+  font-family: var(--font-heading);
+  font-weight: 300;
+  font-size: 1.4rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  padding-top: 2px;
+  font-size: 1.4rem;
+}
+
+.navbar__links a {
+  color: var(--color-panel-text);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: 300;
+  padding: 1rem 1.5rem;
+  border-radius: 999px;
+  transition: background var(--transition), color var(--transition);
+  letter-spacing: 3px;
+}
+
+.navbar__links a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.theme-toggle:hover .navbar__icon {
+  transform: scale(1.1);
+}
+
+.navbar__icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  transition: transform var(--transition);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  font-size: 48px;
+  margin: 0 0 var(--space-lg);
+}
+
+.accordion {
+  max-width: 600px;
+  margin: 0;
+  background: transparent;
+  border-radius: var(--radius);
+  padding: var(--space-sm) var(--space-lg);
+}
+
+.accordion__item {
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.accordion__item:last-child {
+  border-bottom: none;
+}
+
+.accordion__item summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  list-style: none;
+  cursor: pointer;
+}
+
+.accordion__item p,
+.accordion__item ul,
+.accordion__item ol {
+  margin: var(--space-md) 0 0;
+}
+
+.accordion__item h3 {
+  margin: var(--space-md) 0 var(--space-sm);
+  font-size: 1.1rem;
+}
+
+.accordion__item h3:first-of-type {
+  margin-top: var(--space-md);
+}
+
+.accordion__item ul,
+.accordion__item ol {
+  padding-left: 1.5rem;
+}
+
+.accordion__item li + li {
+  margin-top: var(--space-sm);
+}

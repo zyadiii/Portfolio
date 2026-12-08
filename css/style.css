@@ -1,0 +1,113 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html::-webkit-scrollbar {
+  display: none;    
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+main section {
+  padding: var(--space-xl) var(--space-lg);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: none;
+  background: var(--color-bg);
+}
+
+.hero__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.hero__content {
+  flex: 0 0 auto;
+  text-align: left;
+}
+
+.hero__greeting {
+    font-family: var(--font-body);
+  font-size: 48px;
+  font-weight: 300;
+  color: #fff;
+  margin: 0;
+  letter-spacing: 6px;
+}
+
+.hero__name {
+  white-space: nowrap;
+  font-family: var(--font-heading);
+  font-size: 72px; 
+  font-weight: 700;
+  line-height: 1.2;
+  color: #fff;
+  margin: 0 0 var(--space-lg);
+}
+
+.hero__motto {
+  max-width: 520px;
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: 20px;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  color: var(--color-panel-text);
+  margin: 0;
+  word-spacing: 5px;
+}
+
+.hero__avatar {
+  flex-shrink: 0;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #d9d9d9;
+  border: none;
+  box-shadow: 0 0 40px 8px rgba(120, 60, 200, 0.35);
+}
+
+#about, #projects {
+  background: var(--color-bg-alt);
+  max-width: none;                                 
+  padding-left: max(var(--space-lg), calc((100% - 1000px) / 2));
+  padding-right: max(var(--space-lg), calc((100% - 1000px) / 2));
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  font-size: 48px;
+  margin: 0 0 var(--space-lg);
+}
+
+.section-title--line::before {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--color-text);
+  opacity: 0.4;
+  border-radius: 999px;
+}
