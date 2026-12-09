@@ -111,3 +111,11 @@ main section {
   opacity: 0.4;
   border-radius: 999px;
 }
+
+.about-sheader {
+  font-size: 28px;
+}
+
+.accordion__item {
+  max-width: fit-content;
+}
