@@ -154,6 +154,122 @@
   animation: blink 0.8s steps(1) infinite;
 }
 
+.accordion__item .hobbies {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-md) 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.accordion__item .hobbies li {
+  display: flex;
+  padding: 0;                 
+  overflow: hidden;
+  border: 1px solid transparent;
+  transition: transform var(--transition), border-color var(--transition),
+              box-shadow var(--transition);
+}
+
+.accordion__item .hobbies li + li {
+  margin-top: 0;
+}
+
+.accordion__item .hobbies li:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-accent);
+  box-shadow: 0 6px 18px rgba(120, 60, 200, 0.3);
+}
+
+.hobby-btn {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  width: 100%;
+  padding: var(--space-md) var(--space-lg);
+  background: none;
+  border: none;
+  color: var(--color-panel-text);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 300;
+  letter-spacing: 2px;     
+  text-align: center;
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.hobby-btn:hover {
+  color: #fff;
+}
+
+.hobby-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -4px;
+  border-radius: var(--radius);
+}
+
+.accordion__item .goals {
+  list-style: none;
+  counter-reset: goal;
+  padding: 0;
+  margin: var(--space-md) 0 0;
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.accordion__item .goals li {
+  counter-increment: goal;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin: 0;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-panel);
+  color: var(--color-panel-text);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius);
+  letter-spacing: 1px;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.accordion__item .goals li::before {
+  content: counter(goal, decimal-leading-zero);
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+}
+
+.accordion__item .goals li:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 14px rgba(120, 60, 200, 0.25);
+}
+
+@media (max-width: 500px) {
+  .accordion__item .hobbies {
+    grid-template-columns: 1fr;
+  }
+}
+
 @keyframes blink {
   50% { opacity: 0; }
 }
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+}
+
+.accordion__item[open] .goals li {
+  animation: slide-in 0.5s ease backwards;
+}
+
+.accordion__item .goals li:nth-child(2) { animation-delay: 0.15s; }
+.accordion__item .goals li:nth-child(3) { animation-delay: 0.3s; }
+.accordion__item .goals li:nth-child(4) { animation-delay: 0.45s; }

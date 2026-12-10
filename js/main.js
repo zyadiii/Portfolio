@@ -2,6 +2,8 @@ const typeTargets = document.querySelectorAll('[data-type]');
 const prefersReducedMotion = false;
 const TYPING_SPEED = 35;
 const MAX_DURATION = 2000;
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = lightbox.querySelector('img');
 
 let typingQueue = Promise.resolve();
 
@@ -64,3 +66,28 @@ if (!prefersReducedMotion && typeTargets.length) {
     observer.observe(el);
   });
 }
+
+document.querySelectorAll('.hobby-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.getElementById(btn.dataset.modal).showModal();
+  });
+});
+
+document.querySelectorAll('.modal').forEach(modal => {
+  modal.querySelector('.modal__close').addEventListener('click', () => modal.close());
+
+  modal.addEventListener('click', e => {
+    if (e.target === modal) modal.close();
+  });
+});
+
+document.querySelectorAll('.modal__gallery img').forEach(img => {
+  img.addEventListener('click', () => {
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightbox.showModal();
+  });
+});
+
+lightbox.addEventListener('click', () => lightbox.close());
+

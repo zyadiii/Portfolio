@@ -71,18 +71,20 @@
 
                 <details class="accordion__item">
                     <summary class="about-sheader">03 - Hobbies and Interests</summary>
-                    <ul>
-                        <li>Videogames</li>
-                        <li>Portrait Drawings</li>
-                        <li>Listening to music</li>
-                        <li>Exploring different cafes</li>
+                    <ul class="hobbies">
+                        <li>
+                            <button class="hobby-btn" data-modal="games-modal">Videogames</button>
+                        </li>
+                        <li>
+                            <button class="hobby-btn" data-modal="drawings-modal">Portrait Drawings</button>
+                        </li>
                     </ul>
                 </details>
 
                 <details class="accordion__item">
                     <summary class="about-sheader">04 - Goals</summary>
-                    <ul>
-                        <li>Be able to graduate</li>
+                    <ul class="goals">
+                        <li>Graduate</li>
                         <li>Build "cozy" interfaces for games</li>
                         <li>Learn full-stack development</li>
                         <li>Go to Switzerland</li>
@@ -151,6 +153,31 @@
             </form>
         </section>
     </main>
+
+    <dialog id="games-modal" class="modal">
+        <button class="modal__close" aria-label="Close">&times;</button>
+        <h3>Videogames</h3>
+        <p>live laugh singleplayer</p>
+        <div class="modal__gallery">
+            <img src="assets/images/game-1.jpg" alt="Game 1" loading="lazy">
+            <img src="assets/images/game-2.jpg" alt="Game 2" loading="lazy">
+            <img src="assets/images/game-3.jpg" alt="Game 3" loading="lazy">
+        </div>
+    </dialog>
+
+    <dialog id="drawings-modal" class="modal">
+        <button class="modal__close" aria-label="Close">&times;</button>
+        <h3>Portrait Drawings</h3>
+        <p>Some samples :></p>
+        <div class="modal__gallery">
+            <img src="assets/images/portrait-1.jpg" alt="Portrait drawing 1" loading="lazy">
+            <img src="assets/images/portrait-2.jpg" alt="Portrait drawing 2" loading="lazy">
+        </div>
+    </dialog>
+
+        <dialog id="lightbox" class="lightbox">
+        <img src="" alt="">
+    </dialog>
 
     <footer>
         <p>&copy; 2026 Adrian Nolasco</p>
