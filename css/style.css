@@ -119,3 +119,25 @@ main section {
 .accordion__item {
   max-width: fit-content;
 }
+
+.college {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.pup-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.college h3 {
+  margin: 0;
+}
+
+.accordion__item .college ~ p {
+  margin-left: calc(48px + var(--space-md));
+}
