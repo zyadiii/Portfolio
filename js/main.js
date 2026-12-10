@@ -53,17 +53,17 @@ function typeText({ el, typed, rest, text }) {
 if (!prefersReducedMotion && typeTargets.length) {
   const items = new Map();
 
-  const observer = new IntersectionObserver((entries) => {
+  const typingObserver = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
-      observer.unobserve(entry.target);
+      typingObserver.unobserve(entry.target);
       typingQueue = typingQueue.then(() => typeText(items.get(entry.target)));
     });
   }, { threshold: 0.5 });
 
   typeTargets.forEach((el) => {
     items.set(el, prepareTyping(el));
-    observer.observe(el);
+    typingObserver.observe(el);
   });
 }
 
@@ -91,3 +91,23 @@ document.querySelectorAll('.modal__gallery img').forEach(img => {
 
 lightbox.addEventListener('click', () => lightbox.close());
 
+const revealTargets = document.querySelectorAll(
+  '.hero__inner, .section-title, .skill-card, .project-card, .contact-form, #about .accordion__item'
+);
+
+revealTargets.forEach(el => el.classList.add('reveal'));
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    const el = entry.target;
+
+    if (entry.isIntersecting) {
+      el.classList.add('is-visible');
+    } else if (entry.boundingClientRect.top > 0) {
+      // left through the bottom: user scrolled up, so hide it
+      el.classList.remove('is-visible');
+    }
+  });
+}, { threshold: 0.15 });
+
+revealTargets.forEach(el => revealObserver.observe(el));

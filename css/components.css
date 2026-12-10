@@ -249,9 +249,75 @@
   box-shadow: 0 4px 14px rgba(120, 60, 200, 0.25);
 }
 
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  padding: var(--space-lg) var(--space-md);
+  background: var(--color-panel);
+  color: var(--color-panel-text);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  transition: transform var(--transition), border-color var(--transition),
+              box-shadow var(--transition), color var(--transition);
+}
+
+.skill-card__icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.skill-card:hover {
+  transform: scale(1.08);
+  color: #fff;
+  border-color: var(--color-accent);
+  box-shadow: 0 8px 24px rgba(120, 60, 200, 0.35);
+}
+
+.reveal {
+  opacity: 0;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  animation: reveal-up 0.7s ease backwards;
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+.skills-grid .reveal:nth-child(3n + 2) { animation-delay: 0.12s; }
+.skills-grid .reveal:nth-child(3n + 3) { animation-delay: 0.24s; }
+.projects-grid .reveal:nth-child(3n + 2) { animation-delay: 0.12s; }
+.projects-grid .reveal:nth-child(3n + 3) { animation-delay: 0.24s; }
+
+
+
 @media (max-width: 500px) {
   .accordion__item .hobbies {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
