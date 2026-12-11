@@ -246,6 +246,82 @@
   box-shadow: 0 4px 14px rgba(120, 60, 200, 0.25);
 }
 
+.edu-table {
+  width: 100%;
+  margin-top: var(--space-md);
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  letter-spacing: 1px;
+}
+
+.edu-table th,
+.edu-table td {
+  padding: var(--space-md);
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.edu-table th {
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: var(--color-accent);
+}
+
+.edu-table tbody tr {
+  transition: background var(--transition);
+}
+
+.edu-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.goals-table {
+  width: 100%;
+  margin-top: var(--space-md);
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  letter-spacing: 1px;
+}
+
+.goals-table th,
+.goals-table td {
+  padding: var(--space-md) var(--space-lg);
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.goals-table th {
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: var(--color-accent);
+}
+
+.goals-table td:first-child {
+  width: 1%;
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  letter-spacing: 2px;
+}
+
+.goals-table tbody tr {
+  transition: background var(--transition);
+}
+
+.goals-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.goals-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.accordion__item[open] .goals-table tbody tr {
+  animation: slide-in 0.5s ease backwards;
+}
+
+.goals-table tbody tr:nth-child(2) { animation-delay: 0.15s; }
+.goals-table tbody tr:nth-child(3) { animation-delay: 0.3s; }
+.goals-table tbody tr:nth-child(4) { animation-delay: 0.45s; }
 
 /* Shared cards */
 
@@ -439,6 +515,47 @@
   backdrop-filter: blur(4px);
 }
 
+/* Footer */
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm) var(--space-lg);
+  margin-top: var(--space-lg);
+  padding: var(--space-lg);
+  background: linear-gradient(to bottom, var(--color-nav-start) 0%, var(--color-nav-end) 100%);
+  color: var(--color-panel-text);
+  font-family: var(--font-body);
+  font-weight: 300;
+  letter-spacing: 2px;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a {
+  color: var(--color-panel-text);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+@media (max-width: 600px) {
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
 
 /* Animations */
 
