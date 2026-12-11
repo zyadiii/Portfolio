@@ -43,6 +43,10 @@
     --color-panel-dark: #1a1b2e;
     --color-panel-text: #E5EDFF;
 
+    --color-strong: #fff;
+    --color-border: rgba(255, 255, 255, 0.1);
+    --color-field: rgba(255, 255, 255, 0.05);
+
     --font-heading: 'Roboto', sans-serif;
     --font-body: 'Roboto', sans-serif;
 
@@ -54,4 +58,23 @@
     --radius: 16px;
     --shadow: 0 4px 12px rgba(74, 59, 50, 0.12);
     --transition: 0.25s ease;
+}
+
+:root[data-theme="light"] {
+    --color-bg: #f3f6ff;
+    --color-bg-alt: #e3e9f8;
+    --color-nav-start: #dfe7fa;
+    --color-nav-end: #f3f6ff;
+    --color-text: #121725;
+    --color-accent: #295dd6;
+
+    --color-panel: #ffffff;
+    --color-panel-dark: #e3e9f8;
+    --color-panel-text: #1a2036;
+
+    --color-strong: #0b1020;
+    --color-border: rgba(18, 23, 37, 0.12);
+    --color-field: rgba(18, 23, 37, 0.05);
+
+    --shadow: 0 4px 12px rgba(18, 23, 37, 0.1);
 }

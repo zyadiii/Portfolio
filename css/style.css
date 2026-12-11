@@ -50,7 +50,7 @@ main section {
     font-family: var(--font-body);
   font-size: 48px;
   font-weight: 300;
-  color: #fff;
+  color: var(--color-strong);
   margin: 0;
   letter-spacing: 6px;
 }
@@ -61,7 +61,7 @@ main section {
   font-size: 72px; 
   font-weight: 700;
   line-height: 1.2;
-  color: #fff;
+  color: var(--color-strong);
   margin: 0 0 var(--space-lg);
 }
 
@@ -203,7 +203,7 @@ main section {
 
 .modal h3 {
   margin: 0 0 var(--space-md);
-  color: #fff;
+  color: var(--color-strong);
 }
 
 .modal p {
@@ -216,7 +216,7 @@ main section {
   right: var(--space-md);
   background: none;
   border: none;
-  color: #fff;
+  color: var(--color-strong);
   font-size: 1.8rem;
   line-height: 1;
   cursor: pointer;

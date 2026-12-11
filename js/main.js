@@ -119,3 +119,30 @@ contactForm.addEventListener('submit', (e) => {
   contactForm.reset();
   setTimeout(() => successModal.close(), 3000);
 });
+
+const themeToggle = document.getElementById('theme-toggle');
+const themeIcon = document.getElementById('theme-icon');
+const root = document.documentElement;
+
+function applyTheme(theme) {
+  root.dataset.theme = theme;
+
+  const goingToLight = theme === 'dark';
+  themeToggle.setAttribute(
+    'aria-label',
+    goingToLight ? 'Switch to light mode' : 'Switch to dark mode'
+  );
+  themeIcon.src = goingToLight
+    ? 'assets/icons/toggle-light.png'
+    : 'assets/icons/toggle-dark.png';
+
+  try { localStorage.setItem('theme', theme); } catch {}
+}
+
+let savedTheme = 'dark';
+try { savedTheme = localStorage.getItem('theme') || 'dark'; } catch {}
+applyTheme(savedTheme);
+
+themeToggle.addEventListener('click', () => {
+  applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+});

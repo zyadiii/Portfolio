@@ -17,7 +17,7 @@
   font-family: var(--font-heading);
   font-weight: 300;
   font-size: 1.4rem;
-  color: #fff;
+  color: var(--color-strong);
   text-decoration: none;
 }
 
@@ -44,7 +44,7 @@
 }
 
 .navbar__links a:hover {
-  color: #fff;
+  color: var(--color-strong);
   text-decoration: underline;
   text-decoration-color: var(--color-accent);
   text-decoration-thickness: 2px;
@@ -93,7 +93,7 @@
 
 .accordion__item {
   padding: var(--space-md) 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .accordion__item:last-child {
@@ -120,8 +120,8 @@
   flex-shrink: 0;
   width: 0.55em;
   height: 0.55em;
-  border-top: 2px solid #fff;
-  border-left: 2px solid #fff;
+  border-top: 2px solid var(--color-strong);
+  border-left: 2px solid var(--color-strong);
   transform: rotate(45deg);
   transition: transform var(--transition);
 }
@@ -200,7 +200,7 @@
 }
 
 .hobby-btn:hover {
-  color: #fff;
+  color: var(--color-strong);
 }
 
 .hobby-btn:focus-visible {
@@ -258,7 +258,7 @@
 .edu-table td {
   padding: var(--space-md);
   text-align: left;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .edu-table th {
@@ -272,7 +272,7 @@
 }
 
 .edu-table tbody tr:hover {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--color-field);
 }
 
 .goals-table {
@@ -287,7 +287,7 @@
 .goals-table td {
   padding: var(--space-md) var(--space-lg);
   text-align: left;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .goals-table th {
@@ -308,7 +308,7 @@
 }
 
 .goals-table tbody tr:hover {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--color-field);
 }
 
 .goals-table tbody tr:last-child td {
@@ -337,7 +337,7 @@
 
 .skill-card:hover,
 .project-card:hover {
-  color: #fff;
+  color: var(--color-strong);
   border-color: var(--color-accent);
   box-shadow: 0 8px 24px rgba(120, 60, 200, 0.35);
 }
@@ -446,7 +446,7 @@
   padding: var(--space-md);
   background: rgba(255, 255, 255, 0.05);
   color: inherit;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid var(--color-border);
   border-left: 3px solid var(--color-accent);
   border-radius: var(--radius);
   font-family: var(--font-body);
@@ -470,7 +470,7 @@
 .form-group input:focus,
 .form-group textarea:focus {
   outline: none;
-  background: rgba(255, 255, 255, 0.08);
+  background: var(--color-field);
   border-color: var(--color-accent);
   box-shadow: 0 0 0 3px rgba(120, 60, 200, 0.3);
 }
@@ -493,7 +493,7 @@
 
 .btn:hover {
   transform: translateY(-3px);
-  color: #fff;
+  color: var(--color-strong);
   background: var(--color-accent);
   box-shadow: 0 6px 18px rgba(120, 60, 200, 0.35);
 }
@@ -511,7 +511,6 @@
 }
 
 .modal::backdrop {
-  background: rgba(0, 0, 0, 0.6);
   backdrop-filter: blur(4px);
 }
 
@@ -543,7 +542,7 @@ footer a {
 }
 
 footer a:hover {
-  color: #fff;
+  color: var(--color-strong);
   text-decoration: underline;
   text-decoration-color: var(--color-accent);
   text-decoration-thickness: 2px;
