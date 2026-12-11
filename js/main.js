@@ -4,6 +4,8 @@ const TYPING_SPEED = 35;
 const MAX_DURATION = 2000;
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = lightbox.querySelector('img');
+const contactForm = document.getElementById('contact-form');
+const successModal = document.getElementById('success-modal');
 
 let typingQueue = Promise.resolve();
 
@@ -104,10 +106,16 @@ const revealObserver = new IntersectionObserver((entries) => {
     if (entry.isIntersecting) {
       el.classList.add('is-visible');
     } else if (entry.boundingClientRect.top > 0) {
-      // left through the bottom: user scrolled up, so hide it
       el.classList.remove('is-visible');
     }
   });
 }, { threshold: 0.15 });
 
 revealTargets.forEach(el => revealObserver.observe(el));
+
+contactForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  successModal.showModal();
+  contactForm.reset();
+  setTimeout(() => successModal.close(), 3000);
+});

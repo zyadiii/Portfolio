@@ -129,21 +129,21 @@
 
             <div class="projects-grid">
                 <article class="project-card">
-                    <img src="assets/images/project-1.png" alt="Screenshot of my cozy inventory screen">
-                    <h3>Cozy Inventory Screen</h3>
-                    <p>A short line about what it is and what you used to build it.</p>
+                    <img src="assets/images/placeholder.png" alt="Screenshot of my cozy inventory screen">
+                    <h3>Project 1</h3>
+                    <p>desc</p>
                 </article>
 
                 <article class="project-card">
-                    <img src="assets/images/project-2.png" alt="Screenshot of my game UI redesign">
-                    <h3>Game UI Redesign</h3>
-                    <p>A short line about what you changed and why.</p>
+                    <img src="assets/images/placeholder.png" alt="Screenshot of my game UI redesign">
+                    <h3>Project 2</h3>
+                    <p>desc</p>
                 </article>
 
                 <article class="project-card">
-                    <img src="assets/images/project-3.png" alt="Screenshot of my UI teardown">
-                    <h3>UI Teardown</h3>
-                    <p>A short line about the game UI you analyzed.</p>
+                    <img src="assets/images/placeholder.png" alt="Screenshot of my UI teardown">
+                    <h3>Project 3</h3>
+                    <p>desc</p>
                 </article>
             </div>
         </section>
@@ -151,7 +151,7 @@
         <section id="contact">
             <h2 class="section-title">Contact</h2>
             
-            <form class="contact-form" action="#" method="post">
+            <form class="contact-form" id="contact-form" action="#" method="post">
                 <div class="form-group">
                     <label for="name">Name</label>
                     <input type="text" id="name" name="name" placeholder="Your name" required>
@@ -193,7 +193,13 @@
         </div>
     </dialog>
 
-        <dialog id="lightbox" class="lightbox">
+    <dialog id="success-modal" class="modal success-modal">
+        <button class="modal__close" aria-label="Close">&times;</button>
+        <h3>Successfully submitted!</h3>
+        <p>Thanks for reaching out. I'll get back to you soon.</p>
+    </dialog>
+
+    <dialog id="lightbox" class="lightbox">
         <img src="" alt="">
     </dialog>
 
